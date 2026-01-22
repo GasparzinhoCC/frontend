@@ -1,0 +1,51 @@
+
+<main>
+  <!-- Login / Cadastro -->
+  <section id="auth">
+    <h2>Entre e experimente grátis</h2>
+    <input type="email" id="email" placeholder="Seu email">
+    <input type="password" id="password" placeholder="Senha">
+    <button id="loginBtn">Login / Cadastrar</button>
+    <p class="small">Você começa com <strong>5 mensagens grátis</strong>!</p>
+  </section>
+
+  <!-- Área do usuário logado -->
+  <section id="userArea" style="display:none;">
+    <h2>Bem-vindo, <span id="userEmail"></span>!</h2>
+    <p>Mensagens grátis restantes: <span id="freeMessages">0</span></p>
+    <p id="subscriptionStatus"></p>
+    <p id="socialProof">💬 120 pessoas usando o CobraZap IA agora!</p>
+
+    <!-- Chat IA -->
+    <div class="chat-area">
+      <div id="messages" class="messages"></div>
+      <input type="text" id="userMessage" placeholder="Digite sua mensagem...">
+      <button id="sendBtn">Enviar</button>
+    </div>
+
+    <!-- CTA Premium -->
+    <div class="cta">
+      <h3>Desbloqueie seu Premium agora</h3>
+      <ul>
+        <li>Mensagens ilimitadas</li>
+        <li>Respostas mais rápidas</li>
+        <li>Novas funcionalidades todos os dias</li>
+      </ul>
+      <div class="plans">
+        <button id="monthlyPlan" class="premium-btn">Assinar Mensal - R$14,90</button>
+        <button id="annualPlan" class="premium-btn">Assinar Anual - R$149,90</button>
+      </div>
+      <p class="urgency">🔥 Oferta especial: bônus exclusivo por tempo limitado!</p>
+    </div>
+
+    <button id="logoutBtn" class="logout-btn">Sair</button>
+  </section>
+</main>
+
+<footer>
+<p>&copy; 2026 CobraZap IA. Todos os direitos reservados.</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

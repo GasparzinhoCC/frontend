@@ -1,0 +1,25 @@
+* {margin:0;padding:0;box-sizing:border-box;}
+body {font-family:'Arial',sans-serif; background:#f4f6f8;color:#333;}
+header {text-align:center; padding:50px 20px; background:linear-gradient(to right,#0077ff,#00bfff); color:white;}
+header h1 {font-size:2.5em; margin-bottom:10px;}
+header p {font-size:1.2em;}
+main {display:flex; flex-direction:column; align-items:center; padding:30px 20px;}
+section {background:white; padding:30px; border-radius:15px; width:100%; max-width:450px; box-shadow:0 10px 25px rgba(0,0,0,0.1); margin-bottom:20px;}
+input[type="text"], input[type="email"], input[type="password"] {width:100%; padding:12px; margin:8px 0; border-radius:8px; border:1px solid #ccc; font-size:1em;}
+button {width:100%; padding:12px; margin:10px 0; font-size:1.1em; border:none; border-radius:8px; cursor:pointer; transition:all 0.2s;}
+button:hover {opacity:0.9;}
+#loginBtn {background:#0077ff;color:white;}
+.premium-btn {background:#ff6600;color:white;font-weight:bold;}
+.logout-btn {background:#999;color:white;font-weight:bold;}
+.cta {text-align:center; margin-top:20px;}
+.cta h3 {margin-bottom:10px; color:#222;}
+.cta ul {text-align:left; margin:10px 0 20px 20px; color:#555;}
+.plans button {width:48%; margin-right:4%;}
+.plans button:last-child {margin-right:0;}
+.urgency {color:#e60000; font-weight:bold; margin-top:10px;}
+.small {font-size:0.9em; color:#555; text-align:center; margin-top:5px;}
+.chat-area {margin-top:20px; display:flex; flex-direction:column; gap:10px;}
+#messages {height:250px; overflow-y:auto; border:1px solid #ccc; border-radius:8px; padding:10px; background:#f9f9f9;}
+footer {text-align:center; font-size:0.8em; padding:20px 10px; color:#888;}
+.popup {position:fixed; bottom:20px; right:20px; background:#ff6600; color:white; padding:15px 25px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+.popup.hidden {display:none;}
